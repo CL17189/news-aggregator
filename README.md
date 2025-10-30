@@ -67,6 +67,8 @@ Notes
 + Exchange rates are fetched from https://api.exchangerate.host/latest, which does not require an API key.
 
 ### Project Structure
+
+``` bash
 news-aggregator/
 ├─ src/
 │  ├─ App.jsx
@@ -78,3 +80,5 @@ news-aggregator/
 ├─ index.html
 ├─ package.json
 └─ README.md
+```
+![Demo Screenshot](./assets/n-a.png)
