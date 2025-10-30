@@ -26,8 +26,8 @@ A simple React application that aggregates news headlines and displays real-time
 
 ## Demo
 
-![Demo Screenshot](screenshot.png)  
-*(Add a screenshot of your app here if you like)*
+![Demo Screenshot](./n-a.png) 
+
 
 ## Technologies Used
 
@@ -81,4 +81,4 @@ news-aggregator/
 ├─ package.json
 └─ README.md
 ```
-![Demo Screenshot](./assets/n-a.png)
+
